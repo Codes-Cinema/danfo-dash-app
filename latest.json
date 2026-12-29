@@ -1,0 +1,7 @@
+{
+  "android": {
+    "version": "1.2.0",
+    "url": "https://github.com/Codes-Cinema/danfo-dash-app/releases/latest/download/DanfoDash.apk",
+    "notes": ["The game now tells you when a new version is out."]
+  }
+}
